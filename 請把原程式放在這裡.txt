@@ -1,0 +1,3 @@
+把你原本的 snakes_ladders_quiz.py 原封不動放進這個資料夾(保留原始檔案,不要修改)。
+然後在專案根目錄執行:  python tools/export_questions.py
+會產生 questions.json,之後部署到 Render 就不需要再帶原程式。
